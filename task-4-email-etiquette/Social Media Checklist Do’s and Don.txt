@@ -1,0 +1,13 @@
+Social Media Checklist: Do’s and Don’ts for College Students
+Do’s:
+ * Verify Information: Always fact-check content before sharing to avoid spreading inaccurate information or "fake news".
+ * Audit Privacy Settings: Regularly review who can see your "Public Profile" to manage your professional reputation.
+ * Reflect on Permanence: Remember that digital activity—including poorly written code or incorrect answers—can leave a permanent record for future recruiters.
+ * Showcase Genuine Skills: Focus on authenticity by only listing certifications and projects you have truly mastered rather than just "curating" a persona.
+ * Maintain Professional Etiquette: Use a respectful tone when interacting with faculty or industry professionals, treating digital platforms as formal environments.
+Don’ts:
+ * Don't Prioritize Visibility Over Competence: Avoid presenting yourself as an expert in areas where you only have surface-level familiarity.
+ * Don't Post Plagiarized Work: Avoid uploading copied code to repositories like GitHub, as it remains a visible mark of inconsistency or dishonesty.
+ * Don't Use Informal Habits in Formal Spaces: Avoid using the rapid, minimal communication style of instant messaging when sending professional emails or LinkedIn messages.
+ * Don't React Impulsively to Urgency: Never click links or provide login credentials in response to "urgent" internship offers without verifying the sender's actual address.
+ * Don't Bypass Accountability in Groups: Avoid using collaborative tools to hide minimal participation; ensure your individual contribution is meaningful and explainable.

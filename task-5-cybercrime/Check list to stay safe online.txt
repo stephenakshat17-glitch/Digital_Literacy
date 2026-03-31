@@ -1,0 +1,16 @@
+This checklist is designed to protect your digital identity and finances while navigating campus Wi-Fi and digital payment ecosystems.
+Enable Two-Factor Authentication (2FA): Use app-based authenticators (like Google Authenticator) for your university email and social media accounts. Avoid SMS-based 2FA if possible to prevent SIM-swapping.
+Verify UPI "Request Money" Scams: Remember that entering your UPI PIN is only required for sending money, never for receiving it. If someone asks you to enter your PIN to "receive a prize," it is a scam.
+Check the UPI Merchant Name: Before hitting 'Pay' on a QR code at a local vendor or online, always double-check the verified name displayed on the screen to ensure the QR hasn't been tampered with.
+Secure Public Wi-Fi: Avoid logging into bank accounts or student portals using "Free Campus Wi-Fi" unless you are using a trusted VPN to encrypt your data.
+Audit App Permissions: Regularly check your smartphone settings and revoke "Camera," "Contacts," or "SMS" permissions for apps that don't strictly need them.
+Practice Password Hygiene: Use a passphrase (a string of random words) rather than a simple password, and never reuse the same password for your college portal and your personal Gmail.
+Identify HTTPS: Before entering personal details on any website, ensure the URL begins with https:// and shows the padlock icon, especially on exam registration or scholarship portals.
+Be Skeptical of "Urgent" Links: If you receive a WhatsApp message about an "expired" SIM card or a "blocked" bank account, do not click the link. Contact the official customer care directly.
+How to Report Cybercrime
+If you or someone you know falls victim to a scam:
+Immediate Action: Call the National Cyber Crime Helpline at 1930.
+Official Filing: Report the incident online at the National Cyber Crime Reporting Portal: [suspicious link removed].
+Project Report: Personal Reflection
+The most surprising discovery during my research was the sheer sophistication of "Digital Arrest" scams currently targeting individuals in India. I was unaware that fraudsters could so convincingly impersonate law enforcement via video calls, using fake backdrops and legal jargon to keep victims isolated for hours. It highlighted that cybercrime is no longer just about technical "hacking" but is increasingly about psychological manipulation.
+As a result, the one habit I will personally change is my reliance on public Wi-Fi. I used to connect automatically to any available network to save data, but I now realize how easy it is for an attacker to set up a "Twin Access Point" to intercept my traffic. From now on, I will use my mobile hotspot for any sensitive tasks and keep my Wi-Fi toggle off when in public spaces.
